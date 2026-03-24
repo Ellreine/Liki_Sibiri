@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg900"
+   xml:space="preserve"
+   width="682.66669"
+   height="682.66669"
+   viewBox="0 0 682.66669 682.66669"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs id="defs904">
+    <clipPath clipPathUnits="userSpaceOnUse" id="clipPath914">
+      <path d="M 0,512 H 512 V 0 H 0 Z" id="path912" />
+    </clipPath>
+  </defs>
+  <g id="g906" transform="matrix(1.3333333,0,0,-1.3333333,0,682.66667)">
+    <g id="g908">
+      <g id="g910" clip-path="url(#clipPath914)">
+        <g id="g916" transform="translate(135,437)">
+          <path
+             d="m 0,0 h -120 c 0,33.137 26.863,60 60,60 33.137,0 60,-26.863 60,-60 0,-121.655 -60,-240.345 -60,-362 0,-33.137 26.863,-60 60,-60 33.137,0 60,26.863 60,60 h 302"
+             style="fill:none;stroke:#f8a551;stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path918" />
+        </g>
+        <g id="g920" transform="translate(377,75)">
+          <path
+             d="m 0,0 c 0,121.655 60,240.345 60,362 0,33.137 -26.863,60 -60,60 h -302"
+             style="fill:none;stroke:#f8a551;stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path922" />
+        </g>
+        <g id="g924" transform="translate(497,75)">
+          <path
+             d="M 0,0 C 0,-33.137 -26.863,-60 -60,-60"
+             style="fill:none;stroke:#f8a551;stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path926" />
+        </g>
+        <g id="g928" transform="translate(135,15)">
+          <path
+             d="M 0,0 H 302"
+             style="fill:none;stroke:#f8a551;stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path930" />
+        </g>
+        <g id="g932" transform="translate(195,377)">
+          <path
+             d="M 0,0 H 176.995"
+             style="fill:none;stroke:#f8a551;stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path934" />
+        </g>
+        <g id="g936" transform="translate(180.9209,317)">
+          <path
+             d="M 0,0 H 179.055"
+             style="fill:none;stroke:#f8a551;stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path938" />
+        </g>
+        <g id="g940" transform="translate(166.8633,257)">
+          <path
+             d="M 0,0 H 178.273"
+             style="fill:none;stroke:#f8a551;stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path942" />
+        </g>
+        <g id="g944" transform="translate(152.0234,197)">
+          <path
+             d="M 0,0 H 179.056"
+             style="fill:none;stroke:#f8a551;stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path946" />
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
